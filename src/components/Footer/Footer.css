@@ -1,0 +1,33 @@
+.footer {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 15px;
+    border-top: 2px solid #00d4ff;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer a {
+    color: #00d4ff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00d4ff;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+}

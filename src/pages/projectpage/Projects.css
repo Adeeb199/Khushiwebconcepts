@@ -1,0 +1,24 @@
+.projects-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.projects-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.projects-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.projects-item {
+    font-size: 18px;
+    color: #555;
+    margin: 5px 0;
+}
